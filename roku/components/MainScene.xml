@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+ <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+ <children>
+  <Label text="StreamPal" translation="[60,28]" width="550" height="64" color="#a78bfa" font="font:LargeBoldSystemFont" />
+  <Label text="HOME  /  MOVIES  /  TV  /  MY LIST" translation="[620,48]" width="610" height="40" font="font:SmallSystemFont" />
+  <Label id="headline" translation="[60,108]" width="1160" height="60" font="font:LargeBoldSystemFont" />
+  <Label id="summary" translation="[60,172]" width="1160" height="84" wrap="true" font="font:SmallSystemFont" />
+  <Label id="status" translation="[60,262]" width="1160" height="36" color="#a78bfa" font="font:SmallSystemFont" />
+  <RowList id="rows" translation="[60,312]" itemComponentName="PosterCard" itemSize="[1160,194]" rowItemSize="[[218,162]]" rowItemSpacing="[[16,0]]" numRows="2" showRowLabel="[true]" rowLabelOffset="[0,4]" rowFocusAnimationStyle="fixedFocus" />
+  <Rectangle id="detailBg" visible="false" width="1280" height="720" color="#0a0a0a" />
+  <Label id="detailTitle" visible="false" translation="[80,90]" width="1100" height="80" font="font:LargeBoldSystemFont" />
+  <Label id="detailText" visible="false" translation="[80,190]" width="1080" height="160" wrap="true" />
+  <ButtonGroup id="actions" visible="false" translation="[80,390]" />
+  <Video id="player" visible="false" width="1280" height="720" />
+ </children>
+</component>

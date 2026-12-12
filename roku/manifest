@@ -1,0 +1,9 @@
+title=StreamPal
+major_version=0
+minor_version=1
+build_version=0
+ui_resolutions=hd
+splash_color=#0a0a0a
+splash_min_time=0
+mm_icon_focus_hd=pkg:/images/channel.png
+splash_screen_hd=pkg:/images/splash.png

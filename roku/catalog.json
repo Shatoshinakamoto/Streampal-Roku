@@ -1,0 +1,11 @@
+[
+  {
+    "id": "dev-hls",
+    "title": "StreamPal Playback Test",
+    "description": "Development-only HLS test stream from Mux test-streams. External availability is not guaranteed. Replace with your own authorized catalog before distribution.",
+    "kind": "movie",
+    "poster": "pkg:/images/demo.png",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "streamFormat": "hls"
+  }
+]
